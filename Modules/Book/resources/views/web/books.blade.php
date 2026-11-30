@@ -192,7 +192,7 @@
                         <input type="text" id="code" name="code" 
                                class="form-control bg-white border-start-0 rounded-end-3 py-2 pe-3 text-uppercase fw-semibold" 
                                placeholder="{{ __('book::placeholders.code') }}" 
-                               maxlength="20" required autocomplete="off">
+                               maxlength="255" required autocomplete="off">
                     </div>
                     <div class="text-danger small mt-1 step-error d-none" id="code-error"></div>
                 </div>
